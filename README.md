@@ -21,8 +21,8 @@
 
 <br>
 
-- 🔭 Currently exploring **Full-Stack Development**
-- 📚 Strengthening my skills in **React, Node.js, and modern web technologies** 
+- 🔭 Hands-on experience building **enterprise web applications**, from frontend to backend and cloud deployment
+- 🚀 Looking for **full-time opportunities** in full-stack development
 - 🤝 Open to collaborate on **web projects** and **open-source contributions**
 - 🌟 Passionate about building meaningful software and solving real-world problems
 - ☕ Fun fact: Cold coffee is my secret fuel when I'm programming — keeps the ideas brewing!
@@ -39,6 +39,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Ballerina-F7F7F7?style=for-the-badge&logo=ballerina&logoColor=black" alt="Ballerina" />
 
   <!-- Frameworks & Libraries -->
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
